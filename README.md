@@ -1,12 +1,6 @@
-# Verity
+# InterviewMate
 
-**Verity** is an evidence-driven AI Interview Coach for SDE, system-design, and AI/ML
-candidates. It runs adaptive voice mock interviews and produces an **Interview Evidence
-Graph**: every piece of feedback is traceable to a transcript moment, a rubric criterion,
-and a versioned evaluation run.
-
-This repository is a monorepo containing the web application, the API/worker backend,
-shared packages, tests, infrastructure configuration, and project documentation.
+An AI-powered interview preparation platform designed to help candidates improve their interview skills through mock interviews, personalized feedback, performance analysis, and intelligent interview preparation for technical roles.
 
 > **Status:** Milestone 1A (repository foundation) complete. Application code
 > (Next.js frontend, FastAPI backend, database models, authentication) has not been
